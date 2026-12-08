@@ -89,8 +89,7 @@ h2, h3 {
 @st.cache_data
 def load_data():
 
-    df = pd.read_csv(
-        r"C:\Users\User\Downloads\students.csv"
+    df = pd.read_csv("students.csv")
     )
 
     df.columns = df.columns.str.strip()
@@ -576,7 +575,7 @@ with records:
     st.download_button(
         label="⬇️ Download Student Records",
         data=csv_data,
-        file_name="student_performance_report.csv",
+        file_name="students.csv",
         mime="text/csv",
         use_container_width=True
     )
