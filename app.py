@@ -90,7 +90,7 @@ h2, h3 {
 def load_data():
 
     df = pd.read_csv("students.csv")
-    )
+    
 
     df.columns = df.columns.str.strip()
 
